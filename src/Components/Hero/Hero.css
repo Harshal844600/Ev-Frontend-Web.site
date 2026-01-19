@@ -1,0 +1,137 @@
+.hero {
+    margin: 0px 120px;
+    margin-top: 210px;
+    position: relative;
+    z-index: 5;
+    animation: fadeInUp 1s ease-out 0.2s both;
+}
+
+.hero-text {
+    color: #fff;
+    font-size: 90px;
+    font-weight: 700;
+    line-height: 110px;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+}
+
+.hero-text p:first-child {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: float 3s ease-in-out infinite;
+}
+
+.hero-text p:last-child {
+    animation: fadeInUp 1s ease-out 0.4s both;
+}
+
+.hero-explore {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    width: fit-content;
+    margin-top: 70px;
+    padding: 15px 15px;
+    padding-left: 30px;
+    border-radius: 60px;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.85) 100%);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 30px rgba(255, 107, 107, 0.3);
+    animation: fadeInUp 1s ease-out 0.6s both;
+    border: 2px solid transparent;
+}
+
+.hero-explore:hover {
+    box-shadow: 0 15px 50px rgba(255, 107, 107, 0.5);
+    transform: translateY(-5px);
+    background: linear-gradient(135deg, #fff 0%, #fff 100%);
+}
+
+.hero-explore:hover img {
+    animation: slideInArrow 0.6s ease;
+}
+
+.hero-explore p {
+    color: #292929;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.hero-explore img {
+    width: 50px;
+    height: 50px;
+    transition: all 0.3s ease;
+    filter: brightness(0.9);
+}
+
+.hero-dot-play {
+    margin-top: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: fadeInUp 1s ease-out 0.8s both;
+}
+
+.hero-dots {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    list-style: none;
+}
+
+.hero-dot {
+    width: 15px;
+    height: 15px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.hero-dot:hover {
+    background: rgba(255, 255, 255, 0.8);
+    transform: scale(1.2);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+}
+
+.hero-dot.orange {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+    box-shadow: 0 0 20px rgba(255, 107, 107, 0.6);
+    animation: pulse 0.6s ease;
+}
+
+.hero-play {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-play img {
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    filter: drop-shadow(0 0 10px rgba(255, 107, 107, 0.3));
+    animation: fadeInUp 1s ease-out 0.8s both;
+}
+
+.hero-play img:hover {
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 20px rgba(255, 107, 107, 0.6));
+}
+
+@keyframes slideInArrow {
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(10px);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
